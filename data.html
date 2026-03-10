@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Demo HTML div tag</title>
+	<style>
+		body {
+			font-family: arial, helvetica, sans-serif;
+			margin:0;
+			padding:20px;
+			background-color: #f4f4f4;
+			color:#333;
+			line-height: 1.6;
+		}
+		header img {
+			width: 100%;
+			display: flex;
+		}
+		section {
+			margin-top: 30px;
+		}
+		h2 {
+			color: tomato;
+		}
+		ul {
+			margin-left: 20px;
+		}
+		.motto {
+			background-color: lightsalmon;
+			padding: 15px;
+			text-align: center;
+			font-weight: bold;
+			margin-top: 20px;
+			border-radius: 5px;
+		}
+		nav {
+			width: 100%;
+			margin: 0;
+			background-color: salmon;
+		}
+		nav ul {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: flex;
+		}
+		nav ul li {
+			padding: 10px; 25px;
+		}
+		nav ul li a {
+			text-decoration: none;
+			color: white;
+			font-weight: bold;
+		}
+		nav ul li a:hover {
+			color: maroon;
+		}
+		p {
+			text-align: justify;
+		}
+		.table-wrapper {
+            overflow-x: auto;
+            background-color: var(--card-bg);
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--border-color);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .data-table th, .data-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .data-table th {
+            background-color: #e2e8f0;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .data-table td { vertical-align: top; }
+        .data-table tbody tr:hover { background-color: #f1f5f9; }
+        .data-table tbody tr:nth-child(even) { background-color: #f8fafc; }
+
+        .col-date { width: 25%; font-weight: bold; }
+        .col-number { width: 4rem; text-align: center; }
+        .col-year { width: 10rem; text-align: center; }
+        .text-center { text-align: center; }
+	</style>
+</head>
+<body>
+<header>
+	<img src="headerdaa.jpg">
+</header>
+<nav>
+	<ul>
+		<li><a href="index.html">Beranda</a></li>
+		<li><a href="berita.html">Berita</a></li>
+		<li><a href="sejarah.html">Sejarah</a></li>
+		<li><a href="sarpras.html">Sarana & Prasarana</a></li>
+		<li><a href="data.html">Data Murid</a></li>
+	</ul>
+</nav>
+<h1>DATA MURID</h1>
+<p><b>Data Murid SMAN 1 Sleman</b></p>
+<p><b>Tahun pelajaran 2025/2026</b></p>
+
+<table class="data-table">
+	<thead>
+	<tr>
+		<th>Tingkat Pendidikan</th>
+		<th>L</th>
+		<th>P</th>
+		<th>Total</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td>Tingkat 10</td>
+		<td>71</td>
+		<td>181</td>
+		<td>252</td>
+	</tr>
+	<tr>
+		<td>Tingkat 11</td>
+		<td>85</td>
+		<td>167</td>
+		<td>252</td>
+	</tr>
+	<tr>
+		<td>Tingkat 12</td>
+		<td>76</td>
+		<td>176</td>
+		<td>252</td>
+	</tr>
+	<tr>
+		<td>Total</td>
+		<td>261</td>
+		<td>495</td>
+		<td>756</td>
+	</tr>
+</tbody>
+</table>
+</body>
+</html>
